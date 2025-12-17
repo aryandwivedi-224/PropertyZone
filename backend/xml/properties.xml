@@ -1,0 +1,242 @@
+<properties>
+<property id="1">
+<title>Luxury Apartment #1</title>
+<price>5001000</price>
+<city>Dubai</city>
+<location>Downtown</location>
+<bedrooms>2</bedrooms>
+<bathrooms>2</bathrooms>
+<area_sqft>801</area_sqft>
+<description>Spacious apartment with modern amenities.</description>
+<images>
+<image>https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=400</image>
+<image>https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=400</image>
+</images>
+<status>For Sale</status>
+<agent>Green Acres Realty</agent>
+</property>
+<property id="2">
+<title>Luxury Apartment #2</title>
+<price>5002000</price>
+<city>Dubai</city>
+<location>Downtown</location>
+<bedrooms>3</bedrooms>
+<bathrooms>3</bathrooms>
+<area_sqft>802</area_sqft>
+<description>Spacious apartment with modern amenities.</description>
+<images>
+<image>https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=400</image>
+<image>https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=400</image>
+</images>
+<status>For Sale</status>
+<agent>Green Acres Realty</agent>
+</property>
+<property id="3">
+<title>Luxury Apartment #3</title>
+<price>5003000</price>
+<city>Dubai</city>
+<location>Downtown</location>
+<bedrooms>4</bedrooms>
+<bathrooms>1</bathrooms>
+<area_sqft>803</area_sqft>
+<description>Spacious apartment with modern amenities.</description>
+<images>
+<image>https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=400</image>
+<image>https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=400</image>
+</images>
+<status>For Sale</status>
+<agent>Green Acres Realty</agent>
+</property>
+<property id="4">
+<title>Luxury Apartment #4</title>
+<price>5004000</price>
+<city>Dubai</city>
+<location>Downtown</location>
+<bedrooms>5</bedrooms>
+<bathrooms>2</bathrooms>
+<area_sqft>804</area_sqft>
+<description>Spacious apartment with modern amenities.</description>
+<images>
+<image>https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=400</image>
+<image>https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=400</image>
+</images>
+<status>For Sale</status>
+<agent>Green Acres Realty</agent>
+</property>
+<property id="5">
+<title>Luxury Apartment #5</title>
+<price>5005000</price>
+<city>Dubai</city>
+<location>Downtown</location>
+<bedrooms>1</bedrooms>
+<bathrooms>3</bathrooms>
+<area_sqft>805</area_sqft>
+<description>Spacious apartment with modern amenities.</description>
+<images>
+<image>https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=400</image>
+<image>https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=400</image>
+</images>
+<status>For Sale</status>
+<agent>Green Acres Realty</agent>
+</property>
+<property id="6">
+<title>Luxury Apartment #6</title>
+<price>5006000</price>
+<city>Dubai</city>
+<location>Downtown</location>
+<bedrooms>2</bedrooms>
+<bathrooms>1</bathrooms>
+<area_sqft>806</area_sqft>
+<description>Spacious apartment with modern amenities.</description>
+<images>
+<image>https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=400</image>
+<image>https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=400</image>
+</images>
+<status>For Sale</status>
+<agent>Green Acres Realty</agent>
+</property>
+<property id="7">
+<title>Luxury Apartment #7</title>
+<price>5007000</price>
+<city>Dubai</city>
+<location>Downtown</location>
+<bedrooms>3</bedrooms>
+<bathrooms>2</bathrooms>
+<area_sqft>807</area_sqft>
+<description>Spacious apartment with modern amenities.</description>
+<images>
+<image>https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=400</image>
+<image>https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=400</image>
+</images>
+<status>For Sale</status>
+<agent>Green Acres Realty</agent>
+</property>
+<property id="8">
+<title>Luxury Apartment #8</title>
+<price>5008000</price>
+<city>Dubai</city>
+<location>Downtown</location>
+<bedrooms>4</bedrooms>
+<bathrooms>3</bathrooms>
+<area_sqft>808</area_sqft>
+<description>Spacious apartment with modern amenities.</description>
+<images>
+<image>https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=400</image>
+<image>https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=400</image>
+</images>
+<status>For Sale</status>
+<agent>Green Acres Realty</agent>
+</property>
+<property id="9">
+<title>Luxury Apartment #9</title>
+<price>5009000</price>
+<city>Dubai</city>
+<location>Downtown</location>
+<bedrooms>5</bedrooms>
+<bathrooms>1</bathrooms>
+<area_sqft>809</area_sqft>
+<description>Spacious apartment with modern amenities.</description>
+<images>
+<image>https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=400</image>
+<image>https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=400</image>
+</images>
+<status>For Sale</status>
+<agent>Green Acres Realty</agent>
+</property>
+<property id="10">
+<title>Luxury Apartment #10</title>
+<price>5010000</price>
+<city>Dubai</city>
+<location>Downtown</location>
+<bedrooms>1</bedrooms>
+<bathrooms>2</bathrooms>
+<area_sqft>810</area_sqft>
+<description>Spacious apartment with modern amenities.</description>
+<images>
+<image>https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=400</image>
+<image>https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=400</image>
+</images>
+<status>For Sale</status>
+<agent>Green Acres Realty</agent>
+</property>
+<property id="11">
+<title>Luxury Apartment #11</title>
+<price>5011000</price>
+<city>Dubai</city>
+<location>Downtown</location>
+<bedrooms>2</bedrooms>
+<bathrooms>3</bathrooms>
+<area_sqft>811</area_sqft>
+<description>Spacious apartment with modern amenities.</description>
+<images>
+<image>https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=400</image>
+<image>https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=400</image>
+</images>
+<status>For Sale</status>
+<agent>Green Acres Realty</agent>
+</property>
+<property id="12">
+<title>Luxury Apartment #12</title>
+<price>5012000</price>
+<city>Dubai</city>
+<location>Downtown</location>
+<bedrooms>3</bedrooms>
+<bathrooms>1</bathrooms>
+<area_sqft>812</area_sqft>
+<description>Spacious apartment with modern amenities.</description>
+<images>
+<image>https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=400</image>
+<image>https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=400</image>
+</images>
+<status>For Sale</status>
+<agent>Green Acres Realty</agent>
+</property>
+<property id="13">
+<title>Luxury Apartment #13</title>
+<price>5013000</price>
+<city>Dubai</city>
+<location>Downtown</location>
+<bedrooms>4</bedrooms>
+<bathrooms>2</bathrooms>
+<area_sqft>813</area_sqft>
+<description>Spacious apartment with modern amenities.</description>
+<images>
+<image>https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=400</image>
+<image>https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=400</image>
+</images>
+<status>For Sale</status>
+<agent>Green Acres Realty</agent>
+</property>
+<property id="14">
+<title>Luxury Apartment #14</title>
+<price>5014000</price>
+<city>Dubai</city>
+<location>Downtown</location>
+<bedrooms>5</bedrooms>
+<bathrooms>3</bathrooms>
+<area_sqft>814</area_sqft>
+<description>Spacious apartment with modern amenities.</description>
+<images>
+<image>https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=400</image>
+<image>https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=400</image>
+</images>
+<status>For Sale</status>
+<agent>Green Acres Realty</agent>
+</property>
+<property id="15">
+<title>Luxury Apartment #15</title>
+<price>5015000</price>
+<city>Dubai</city>
+<location>Downtown</location>
+<bedrooms>1</bedrooms>
+<bathrooms>1</bathrooms>
+<area_sqft>815</area_sqft>
+<description>Spacious apartment with modern amenities.</description>
+<images>
+<image>https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=400</image>
+<image>https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=400</image>
+</images>
+<status>For Sale</status>
+<agent>Green Acres Realty</agent>
+</property>
+</properties>
